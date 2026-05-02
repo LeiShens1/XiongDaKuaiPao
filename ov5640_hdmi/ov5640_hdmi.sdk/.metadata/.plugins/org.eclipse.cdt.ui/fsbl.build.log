@@ -1,0 +1,8 @@
+04:19:33 **** Auto Build of configuration Debug for project fsbl ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for 'main-build'.
+
+04:19:33 Build Finished (took 240ms)
+

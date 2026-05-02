@@ -1,0 +1,7 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]E:\XiongDa\20_ov5640_hdmi\ov5640_hdmi\ov5640_hdmi.sdk\fsbl\Debug\fsbl.elf
+	E:\XiongDa\20_ov5640_hdmi\ov5640_hdmi\ov5640_hdmi.sdk\design_1_wrapper_hw_platform_0\design_1_wrapper.bit
+	E:\XiongDa\20_ov5640_hdmi\ov5640_hdmi\ov5640_hdmi.runs\impl_1\design_1_wrapper.bit
+}

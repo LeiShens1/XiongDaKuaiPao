@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wdb" id="1">
+         <top_modules>
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="200000fs"></ZoomStartTime>
+      <ZoomEndTime time="1118151fs"></ZoomEndTime>
+      <Cursor1Time time="0fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="307"></NameColumnWidth>
+      <ValueColumnWidth column_width="147"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="16" />
+   <wave_markers>
+   </wave_markers>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWADDR" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWADDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWADDR[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWBURST" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWBURST[1:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWBURST[1:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWCACHE" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWCACHE[3:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWCACHE[3:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWLEN" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWLEN[7:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWLEN[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWPROT" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWPROT[2:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWPROT[2:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWREADY" type="logic">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWREADY</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWREADY</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWSIZE" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWSIZE[2:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWSIZE[2:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_AWVALID" type="logic">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_AWVALID</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_AWVALID</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_BREADY" type="logic">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_BREADY</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_BREADY</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_BRESP" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_BRESP[1:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_BRESP[1:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_BVALID" type="logic">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_BVALID</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_BVALID</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_WDATA" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_WDATA[63:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_WDATA[63:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_WLAST" type="logic">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_WLAST</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_WLAST</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_WREADY" type="logic">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_WREADY</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_WREADY</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_WSTRB" type="array">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_WSTRB[7:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_WSTRB[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject fp_name="design_1_i/axi_vdma_0_M_AXI_S2MM_WVALID" type="logic">
+      <obj_property name="ElementShortName">design_1_i/axi_vdma_0_M_AXI_S2MM_WVALID</obj_property>
+      <obj_property name="ObjectShortName">axi_vdma_0_M_AXI_S2MM_WVALID</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+</wave_config>

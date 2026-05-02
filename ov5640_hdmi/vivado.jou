@@ -1,0 +1,826 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Apr 21 16:20:19 2026
+# Process ID: 40496
+# Current directory: E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent40296 E:\XiongDa\20_ov5640_hdmi\ov5640_hdmi\ov5640_hdmi.xpr
+# Log file: E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/vivado.log
+# Journal file: E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.xpr
+update_compile_order -fileset sources_1
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+file mkdir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new
+close [ open E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/ov5640_lei.v w ]
+add_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/ov5640_lei.v
+update_compile_order -fileset sources_1
+close [ open E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/power_on_delay.v w ]
+add_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/power_on_delay.v
+update_compile_order -fileset sources_1
+close [ open E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/system_ctrl.v w ]
+add_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/system_ctrl.v
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/system_ctrl.v] -no_script -reset -force -quiet
+remove_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/system_ctrl.v
+create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name clk_wiz_0 -dir e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/ip
+set_property -dict [list CONFIG.PRIMITIVE {MMCM} CONFIG.PRIM_IN_FREQ {50} CONFIG.CLKOUT2_USED {true} CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {24} CONFIG.RESET_TYPE {ACTIVE_LOW} CONFIG.CLKIN1_JITTER_PS {200.0} CONFIG.CLKOUT1_DRIVES {BUFG} CONFIG.CLKOUT2_DRIVES {BUFG} CONFIG.CLKOUT3_DRIVES {BUFG} CONFIG.CLKOUT4_DRIVES {BUFG} CONFIG.CLKOUT5_DRIVES {BUFG} CONFIG.CLKOUT6_DRIVES {BUFG} CONFIG.CLKOUT7_DRIVES {BUFG} CONFIG.FEEDBACK_SOURCE {FDBK_AUTO} CONFIG.MMCM_DIVCLK_DIVIDE {1} CONFIG.MMCM_CLKFBOUT_MULT_F {18.000} CONFIG.MMCM_CLKIN1_PERIOD {20.000} CONFIG.MMCM_CLKIN2_PERIOD {10.0} CONFIG.MMCM_COMPENSATION {ZHOLD} CONFIG.MMCM_CLKOUT0_DIVIDE_F {37.500} CONFIG.MMCM_CLKOUT1_DIVIDE {9} CONFIG.NUM_OUT_CLKS {2} CONFIG.RESET_PORT {resetn} CONFIG.CLKOUT1_JITTER {249.460} CONFIG.CLKOUT1_PHASE_ERROR {161.614} CONFIG.CLKOUT2_JITTER {175.200} CONFIG.CLKOUT2_PHASE_ERROR {161.614}] [get_ips clk_wiz_0]
+generate_target {instantiation_template} [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+generate_target all [get_files  e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+catch { config_ip_cache -export [get_ips -all clk_wiz_0] }
+export_ip_user_files -of_objects [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci]
+launch_runs -jobs 8 clk_wiz_0_synth_1
+export_simulation -of_objects [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci] -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/sim_scripts -ip_user_files_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files -ipstatic_source_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Xilinx/Xlib} {questa=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/questa} {riviera=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/riviera} {activehdl=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top ov5640_lei [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close [ open E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/reg_config.v w ]
+add_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/reg_config.v
+update_compile_order -fileset sources_1
+close [ open E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/i2c_com.v w ]
+add_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/i2c_com.v
+update_compile_order -fileset sources_1
+close [ open E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/CMOS_Capture.v w ]
+add_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/CMOS_Capture.v
+update_compile_order -fileset sources_1
+reset_run design_1_processing_system7_0_0_synth_1
+launch_runs design_1_processing_system7_0_0_synth_1
+wait_on_run design_1_processing_system7_0_0_synth_1
+synth_design -rtl -name rtl_1
+synth_design -rtl -name rtl_1
+synth_design -rtl -name rtl_1
+synth_design -rtl -name rtl_1
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top design_1_wrapper [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+launch_sdk -workspace E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk -hwspec E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top ov5640_lei [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+refresh_design
+refresh_design
+refresh_design
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+refresh_design
+refresh_design
+ipx::package_project -root_dir e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs -vendor xilinx.com -library user -taxonomy /UserIP
+refresh_design
+refresh_design
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+ipx::package_project -root_dir e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs -vendor xilinx.com -library user -taxonomy /UserIP
+set_property core_revision 2 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+set_property  ip_repo_paths  {e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ip_repo} [current_project]
+update_ip_catalog
+update_ip_catalog -rebuild
+set_property  ip_repo_paths  {e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ip_repo E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp} [current_project]
+update_ip_catalog
+set_property  ip_repo_paths  {e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ip_repo} [current_project]
+update_ip_catalog
+update_ip_catalog -rebuild
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top design_1_wrapper [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:ov5640_lei:1.0 ov5640_lei_0
+endgroup
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:clk_wiz:6.0 clk_wiz_1
+endgroup
+set_property location {2 398 1219} [get_bd_cells clk_wiz_1]
+set_property -dict [list CONFIG.PRIM_IN_FREQ.VALUE_SRC PROPAGATED] [get_bd_cells clk_wiz_1]
+set_property -dict [list CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {24} CONFIG.MMCM_DIVCLK_DIVIDE {5} CONFIG.MMCM_CLKFBOUT_MULT_F {50.250} CONFIG.MMCM_CLKOUT0_DIVIDE_F {41.875} CONFIG.CLKOUT1_JITTER {305.592} CONFIG.CLKOUT1_PHASE_ERROR {298.923}] [get_bd_cells clk_wiz_1]
+set_property -dict [list CONFIG.RESET_TYPE {ACTIVE_LOW} CONFIG.RESET_PORT {resetn}] [get_bd_cells clk_wiz_1]
+connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins clk_wiz_1/clk_in1]
+connect_bd_net [get_bd_pins processing_system7_0/FCLK_RESET0_N] [get_bd_pins clk_wiz_1/resetn]
+connect_bd_net [get_bd_pins clk_wiz_1/clk_out1] [get_bd_pins ov5640_lei_0/clk_camera]
+connect_bd_net [get_bd_pins clk_wiz_1/locked] [get_bd_pins ov5640_lei_0/clk_locked]
+delete_bd_objs [get_bd_nets cmos_vsync_0_1]
+delete_bd_objs [get_bd_nets cmos_href_0_1]
+delete_bd_objs [get_bd_nets cmos_data_0_1]
+delete_bd_objs [get_bd_nets cmos_pclk_0_1]
+connect_bd_net [get_bd_ports cmos_vsync] [get_bd_pins ov5640_lei_0/CMOS_VSYNC]
+connect_bd_net [get_bd_ports cmos_href] [get_bd_pins ov5640_lei_0/CMOS_HREF]
+connect_bd_net [get_bd_ports cmos_pclk] [get_bd_pins ov5640_lei_0/CMOS_PCLK]
+connect_bd_net [get_bd_ports cmos_data] [get_bd_pins ov5640_lei_0/CMOS_DB]
+delete_bd_objs [get_bd_nets cmos_data_1] [get_bd_ports cmos_data]
+undo
+delete_bd_objs [get_bd_nets cmos_data_1] [get_bd_ports cmos_data]
+startgroup
+make_bd_pins_external  [get_bd_pins ov5640_lei_0/CMOS_DB]
+endgroup
+set_property location {-22 1097} [get_bd_ports CMOS_DB_0]
+set_property name cmos_data [get_bd_ports CMOS_DB_0]
+delete_bd_objs [get_bd_nets ddr3_hdmi_ov5640_0_vsync]
+undo
+delete_bd_objs [get_bd_nets ddr3_hdmi_ov5640_0_vsync]
+connect_bd_net [get_bd_pins ov5640_lei_0/vsync] [get_bd_pins v_vid_in_axi4s_0/vid_vsync]
+delete_bd_objs [get_bd_nets ddr3_hdmi_ov5640_0_capture_data]
+connect_bd_net [get_bd_pins ov5640_lei_0/capture_data] [get_bd_pins v_vid_in_axi4s_0/vid_data]
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+delete_bd_objs [get_bd_nets ddr3_hdmi_ov5640_0_cmos_clk_en]
+connect_bd_net [get_bd_pins ov5640_lei_0/cmos_clk_en] [get_bd_pins v_vid_in_axi4s_0/vid_io_in_ce]
+connect_bd_net [get_bd_ports cmos_data] [get_bd_pins ddr3_hdmi_ov5640_0/cmos_data]
+delete_bd_objs [get_bd_nets CMOS_DB_0_1]
+undo
+undo
+delete_bd_objs [get_bd_nets ddr3_hdmi_ov5640_0_data_active]
+connect_bd_net [get_bd_pins ov5640_lei_0/cmos_data_vld] [get_bd_pins v_vid_in_axi4s_0/vid_active_video]
+delete_bd_objs [get_bd_nets ddr3_hdmi_ov5640_0_cmos_rst_n]
+connect_bd_net [get_bd_ports cmos_rst_n] [get_bd_pins ov5640_lei_0/cmos_rst_n]
+delete_bd_objs [get_bd_nets ddr3_hdmi_ov5640_0_pclk]
+connect_bd_net [get_bd_pins v_vid_in_axi4s_0/vid_io_in_clk] [get_bd_pins ov5640_lei_0/pclk]
+startgroup
+make_bd_pins_external  [get_bd_pins ov5640_lei_0/cmos_pwdn]
+endgroup
+set_property name cmos_pwdn [get_bd_ports cmos_pwdn_0]
+startgroup
+make_bd_pins_external  [get_bd_pins ov5640_lei_0/CMOS_XCLK]
+endgroup
+set_property name CMOS_XCLK [get_bd_ports CMOS_XCLK_0]
+startgroup
+make_bd_pins_external  [get_bd_pins ov5640_lei_0/CMOS_SCLK]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins ov5640_lei_0/CMOS_SDAT]
+endgroup
+set_property name CMOS_SCLK [get_bd_ports CMOS_SCLK_0]
+set_property name CMOS_SDAT [get_bd_ports CMOS_SDAT_0]
+startgroup
+make_bd_pins_external  [get_bd_pins ov5640_lei_0/KEY1]
+endgroup
+set_property name KEY [get_bd_ports KEY1_0]
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+delete_bd_objs [get_bd_intf_nets processing_system7_0_GPIO_0] [get_bd_intf_ports emio_sccb]
+regenerate_bd_layout
+undo
+delete_bd_objs [get_bd_nets util_vector_logic_0_Res] [get_bd_cells ddr3_hdmi_ov5640_0]
+delete_bd_objs [get_bd_cells util_vector_logic_0]
+set_property location {2 538 1049} [get_bd_cells ov5640_lei_0]
+set_property location {1.5 265 997} [get_bd_cells clk_wiz_1]
+validate_bd_design
+make_wrapper -files [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -top
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+upgrade_ip -vlnv xilinx.com:user:ov5640_lei:1.0 [get_ips  design_1_ov5640_lei_0_0] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips design_1_ov5640_lei_0_0] -no_script -sync -force -quiet
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top ov5640_lei [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+report_ip_status -name ip_status 
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+upgrade_ip -vlnv xilinx.com:user:ov5640_lei:1.0 [get_ips  design_1_ov5640_lei_0_0] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips design_1_ov5640_lei_0_0] -no_script -sync -force -quiet
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei_v1_0_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp/ov5640_lei_v1_0_project e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/component.xml
+current_project ov5640_hdmi
+current_project ov5640_lei_v1_0_project
+update_compile_order -fileset sources_1
+current_project ov5640_hdmi
+current_project ov5640_lei_v1_0_project
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close_project
+ipx::package_project -root_dir e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs -vendor xilinx.com -library user -taxonomy /UserIP -force
+set_property core_revision 2 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs
+upgrade_ip -vlnv xilinx.com:user:ov5640_lei:1.0 [get_ips  design_1_ov5640_lei_0_0] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips design_1_ov5640_lei_0_0] -no_script -sync -force -quiet
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+catch { config_ip_cache -export [get_ips -all design_1_v_vid_in_axi4s_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_v_vid_in_axi4s_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_processing_system7_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_processing_system7_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_axi_vdma_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_axi_vdma_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_v_axi4s_vid_out_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_v_axi4s_vid_out_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_v_tc_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_v_tc_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_clk_wiz_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_clk_wiz_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_hdmi_trans_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_hdmi_trans_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_rst_ps7_0_50M_0] }
+catch { [ delete_ip_run [get_ips -all design_1_rst_ps7_0_50M_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_ila_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_ila_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_xbar_0] }
+catch { [ delete_ip_run [get_ips -all design_1_xbar_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_ov5640_lei_0_0] }
+catch { config_ip_cache -export [get_ips -all design_1_clk_wiz_1_0] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_1] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_0] }
+export_ip_user_files -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+launch_runs -jobs 8 {design_1_ov5640_lei_0_0_synth_1 design_1_clk_wiz_1_0_synth_1}
+export_simulation -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/sim_scripts -ip_user_files_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files -ipstatic_source_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Xilinx/Xlib} {questa=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/questa} {riviera=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/riviera} {activehdl=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+report_ip_status -name ip_status 
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+upgrade_ip -vlnv xilinx.com:user:ov5640_lei:1.0 [get_ips  design_1_ov5640_lei_0_0] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips design_1_ov5640_lei_0_0] -no_script -sync -force -quiet
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+catch { config_ip_cache -export [get_ips -all design_1_ov5640_lei_0_0] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_1] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_0] }
+export_ip_user_files -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+export_simulation -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/sim_scripts -ip_user_files_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files -ipstatic_source_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Xilinx/Xlib} {questa=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/questa} {riviera=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/riviera} {activehdl=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei_v1_0_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp/ov5640_lei_v1_0_project e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/component.xml
+update_compile_order -fileset sources_1
+current_project ov5640_hdmi
+current_project ov5640_lei_v1_0_project
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/synth/design_1_axi_smc_0.v] -no_script -reset -force -quiet
+remove_files  e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/synth/design_1_axi_smc_0.v
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/sim/design_1_axi_smc_0.v] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_2/sim/bd_afc3_arsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_4/sim/bd_afc3_awsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_6/sim/bd_afc3_bsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_21/sim/bd_afc3_m00arn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_23/sim/bd_afc3_m00awn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_25/sim/bd_afc3_m00bn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_26/sim/bd_afc3_m00e_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_22/sim/bd_afc3_m00rn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_20/sim/bd_afc3_m00s2a_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_24/sim/bd_afc3_m00wn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_0/sim/bd_afc3_one_0.v] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_1/sim/bd_afc3_psr_aclk_0.vhd] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_3/sim/bd_afc3_rsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_10/sim/bd_afc3_s00a2s_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_7/sim/bd_afc3_s00mmu_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_9/sim/bd_afc3_s00sic_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_8/sim/bd_afc3_s00tr_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_16/sim/bd_afc3_s01a2s_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_13/sim/bd_afc3_s01mmu_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_15/sim/bd_afc3_s01sic_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_14/sim/bd_afc3_s01tr_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_11/sim/bd_afc3_sarn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_17/sim/bd_afc3_sawn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_19/sim/bd_afc3_sbn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_12/sim/bd_afc3_srn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_18/sim/bd_afc3_swn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_5/sim/bd_afc3_wsw_0.sv] -no_script -reset -force -quiet
+remove_files  {e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/sim/design_1_axi_smc_0.v e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_2/sim/bd_afc3_arsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_4/sim/bd_afc3_awsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_6/sim/bd_afc3_bsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_21/sim/bd_afc3_m00arn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_23/sim/bd_afc3_m00awn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_25/sim/bd_afc3_m00bn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_26/sim/bd_afc3_m00e_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_22/sim/bd_afc3_m00rn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_20/sim/bd_afc3_m00s2a_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_24/sim/bd_afc3_m00wn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_0/sim/bd_afc3_one_0.v e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_1/sim/bd_afc3_psr_aclk_0.vhd e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_3/sim/bd_afc3_rsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_10/sim/bd_afc3_s00a2s_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_7/sim/bd_afc3_s00mmu_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_9/sim/bd_afc3_s00sic_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_8/sim/bd_afc3_s00tr_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_16/sim/bd_afc3_s01a2s_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_13/sim/bd_afc3_s01mmu_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_15/sim/bd_afc3_s01sic_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_14/sim/bd_afc3_s01tr_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_11/sim/bd_afc3_sarn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_17/sim/bd_afc3_sawn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_19/sim/bd_afc3_sbn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_12/sim/bd_afc3_srn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_18/sim/bd_afc3_swn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_5/sim/bd_afc3_wsw_0.sv}
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/4649/hdl/xlconstant_v1_1_vl_rfs.v] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b2d0/hdl/verilog/sc_node_v1_0_10_t_reqsend.svh] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/979d/hdl/verilog/sc_util_v1_0_4_constants.vh] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/979d/hdl/verilog/sc_util_v1_0_4_structs.svh] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b89e/hdl/sc_axi2sc_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b387/hdl/sc_exit_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/f85e/hdl/sc_mmu_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b2d0/hdl/sc_node_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/7005/hdl/sc_sc2axi_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/9ade/hdl/sc_si_converter_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/c012/hdl/sc_switchboard_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/ca72/hdl/sc_transaction_regulator_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/979d/hdl/sc_util_v1_0_vl_rfs.sv] -no_script -reset -force -quiet
+remove_files  {e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/4649/hdl/xlconstant_v1_1_vl_rfs.v e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b2d0/hdl/verilog/sc_node_v1_0_10_t_reqsend.svh e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/979d/hdl/verilog/sc_util_v1_0_4_constants.vh e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/979d/hdl/verilog/sc_util_v1_0_4_structs.svh e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b89e/hdl/sc_axi2sc_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b387/hdl/sc_exit_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/f85e/hdl/sc_mmu_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/b2d0/hdl/sc_node_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/7005/hdl/sc_sc2axi_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/9ade/hdl/sc_si_converter_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/c012/hdl/sc_switchboard_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/ca72/hdl/sc_transaction_regulator_v1_0_vl_rfs.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/979d/hdl/sc_util_v1_0_vl_rfs.sv}
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/sim/bd_afc3.v] -no_script -reset -force -quiet
+remove_files  e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/sim/bd_afc3.v
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_2/synth/bd_afc3_arsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_4/synth/bd_afc3_awsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_6/synth/bd_afc3_bsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_21/synth/bd_afc3_m00arn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_23/synth/bd_afc3_m00awn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_25/synth/bd_afc3_m00bn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_26/synth/bd_afc3_m00e_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_22/synth/bd_afc3_m00rn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_20/synth/bd_afc3_m00s2a_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_24/synth/bd_afc3_m00wn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_0/synth/bd_afc3_one_0.v] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_1/synth/bd_afc3_psr_aclk_0.vhd] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_3/synth/bd_afc3_rsw_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_10/synth/bd_afc3_s00a2s_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_7/synth/bd_afc3_s00mmu_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_9/synth/bd_afc3_s00sic_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_8/synth/bd_afc3_s00tr_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_16/synth/bd_afc3_s01a2s_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_13/synth/bd_afc3_s01mmu_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_15/synth/bd_afc3_s01sic_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_14/synth/bd_afc3_s01tr_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_11/synth/bd_afc3_sarn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_17/synth/bd_afc3_sawn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_19/synth/bd_afc3_sbn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_12/synth/bd_afc3_srn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_18/synth/bd_afc3_swn_0.sv] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_5/synth/bd_afc3_wsw_0.sv] -no_script -reset -force -quiet
+remove_files  {e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_2/synth/bd_afc3_arsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_4/synth/bd_afc3_awsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_6/synth/bd_afc3_bsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_21/synth/bd_afc3_m00arn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_23/synth/bd_afc3_m00awn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_25/synth/bd_afc3_m00bn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_26/synth/bd_afc3_m00e_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_22/synth/bd_afc3_m00rn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_20/synth/bd_afc3_m00s2a_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_24/synth/bd_afc3_m00wn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_0/synth/bd_afc3_one_0.v e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_1/synth/bd_afc3_psr_aclk_0.vhd e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_3/synth/bd_afc3_rsw_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_10/synth/bd_afc3_s00a2s_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_7/synth/bd_afc3_s00mmu_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_9/synth/bd_afc3_s00sic_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_8/synth/bd_afc3_s00tr_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_16/synth/bd_afc3_s01a2s_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_13/synth/bd_afc3_s01mmu_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_15/synth/bd_afc3_s01sic_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_14/synth/bd_afc3_s01tr_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_11/synth/bd_afc3_sarn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_17/synth/bd_afc3_sawn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_19/synth/bd_afc3_sbn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_12/synth/bd_afc3_srn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_18/synth/bd_afc3_swn_0.sv e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_5/synth/bd_afc3_wsw_0.sv}
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd] -no_script -reset -force -quiet
+remove_files  e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ipshared/8842/hdl/proc_sys_reset_v5_0_vh_rfs.vhd
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_vdma_0_0/design_1_axi_vdma_0_0.xci] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_hdmi_trans_0_0/design_1_hdmi_trans_0_0.xci] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0.xci] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_v_axi4s_vid_out_0_0/design_1_v_axi4s_vid_out_0_0.xci] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_v_tc_0_0/design_1_v_tc_0_0.xci] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_v_vid_in_axi4s_0_0/design_1_v_vid_in_axi4s_0_0.xci] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_xbar_0/design_1_xbar_0.xci] -no_script -reset -force -quiet
+remove_files  {e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_axi_vdma_0_0/design_1_axi_vdma_0_0.xci e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_hdmi_trans_0_0/design_1_hdmi_trans_0_0.xci e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0.xci e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_v_axi4s_vid_out_0_0/design_1_v_axi4s_vid_out_0_0.xci e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_v_tc_0_0/design_1_v_tc_0_0.xci e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_v_vid_in_axi4s_0_0/design_1_v_vid_in_axi4s_0_0.xci e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/ip/design_1_xbar_0/design_1_xbar_0.xci}
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+current_project ov5640_hdmi
+set_property core_revision 3 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+current_project ov5640_lei_v1_0_project
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs
+upgrade_ip -vlnv xilinx.com:user:ov5640_lei:1.0 [get_ips  design_1_ov5640_lei_0_0] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips design_1_ov5640_lei_0_0] -no_script -sync -force -quiet
+report_ip_status -name ip_status 
+make_wrapper -files [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -top
+report_ip_status -name ip_status 
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+upgrade_ip -vlnv xilinx.com:user:ov5640_lei:1.0 [get_ips  design_1_ov5640_lei_0_0] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips design_1_ov5640_lei_0_0] -no_script -sync -force -quiet
+report_ip_status -name ip_status 
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei_v1_0_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp/ov5640_lei_v1_0_project e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/component.xml
+update_compile_order -fileset sources_1
+close_project
+ipx::infer_core -vendor xilinx.com -library user -taxonomy /UserIP E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new
+ipx::edit_ip_in_project -upgrade true -name edit_ip_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/component.xml
+ipx::current_core e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/component.xml
+update_compile_order -fileset sources_1
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei_v1_0_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp/ov5640_lei_v1_0_project e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/component.xml
+update_compile_order -fileset sources_1
+close_project
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+delete_bd_objs [get_bd_nets clk_wiz_1_locked] [get_bd_nets Net] [get_bd_nets cmos_vsync_1] [get_bd_nets ov5640_lei_0_cmos_pwdn] [get_bd_nets ov5640_lei_0_CMOS_SCLK] [get_bd_nets ov5640_lei_0_cmos_clk_en] [get_bd_nets CMOS_DB_0_1] [get_bd_nets ov5640_lei_0_cmos_data_vld] [get_bd_nets cmos_href_1] [get_bd_nets cmos_pclk_1] [get_bd_nets ov5640_lei_0_cmos_rst_n] [get_bd_nets ov5640_lei_0_vsync] [get_bd_nets ov5640_lei_0_pclk] [get_bd_nets clk_wiz_1_clk_out1] [get_bd_nets ov5640_lei_0_CMOS_XCLK] [get_bd_nets ov5640_lei_0_capture_data] [get_bd_nets KEY1_0_1] [get_bd_cells ov5640_lei_0]
+report_ip_status -name ip_status 
+update_ip_catalog -delete_ip xilinx.com:user:ov5640_lei:1.0 -repo_path e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs
+report_ip_status -name ip_status 
+ipx::unload_core e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/component.xml
+export_ip_user_files -of_objects  [get_files e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/component.xml] -no_script -reset -force -quiet
+remove_files  e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/component.xml
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+import_files -norecurse {E:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/power_on_delay.v E:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/CMOS_Capture.v E:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/ov5640_lei.v E:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/reg_config.v E:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/i2c_com.v}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/reg_config.v] -no_script -reset -force -quiet
+remove_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/reg_config.v
+export_ip_user_files -of_objects  [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/power_on_delay.v] -no_script -reset -force -quiet
+remove_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/power_on_delay.v
+remove_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/power_on_delay.v
+export_ip_user_files -of_objects  [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/CMOS_Capture.v] -no_script -reset -force -quiet
+remove_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/CMOS_Capture.v
+export_ip_user_files -of_objects  [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/i2c_com.v] -no_script -reset -force -quiet
+remove_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/i2c_com.v
+export_ip_user_files -of_objects  [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/ov5640_lei.v] -no_script -reset -force -quiet
+remove_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/ov5640_lei.v
+ipx::package_project -root_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false
+ipx::unload_core e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports/component.xml
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports/component.xml
+update_compile_order -fileset sources_1
+close_project
+ipx::package_project -root_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports/new -vendor xilinx.com -library user -taxonomy /UserIP -import_files -set_current false
+ipx::unload_core e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports/new/component.xml
+ipx::edit_ip_in_project -upgrade true -name tmp_edit_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports/new e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/imports/new/component.xml
+update_compile_order -fileset sources_1
+close_project
+ipx::infer_core -vendor xilinx.com -library user -taxonomy /UserIP E:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp e:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/component.xml
+ipx::current_core e:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/component.xml
+update_compile_order -fileset sources_1
+set_property core_revision 2 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+set_property  ip_repo_paths  {e:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new e:/xiongda/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs e:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ip_repo} [current_project]
+update_ip_catalog
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:user:ov5640_lei:1.0 ov5640_lei_0
+endgroup
+set_property location {3 664 1067} [get_bd_cells ov5640_lei_0]
+connect_bd_net [get_bd_pins clk_wiz_1/clk_out1] [get_bd_pins ov5640_lei_0/clk_camera]
+connect_bd_net [get_bd_pins clk_wiz_1/locked] [get_bd_pins ov5640_lei_0/clk_locked]
+connect_bd_net [get_bd_ports cmos_vsync] [get_bd_pins ov5640_lei_0/CMOS_VSYNC]
+connect_bd_net [get_bd_ports cmos_href] [get_bd_pins ov5640_lei_0/CMOS_HREF]
+connect_bd_net [get_bd_ports cmos_pclk] [get_bd_pins ov5640_lei_0/CMOS_PCLK]
+connect_bd_net [get_bd_ports KEY] [get_bd_pins ov5640_lei_0/KEY1]
+delete_bd_objs [get_bd_ports cmos_data]
+startgroup
+make_bd_pins_external  [get_bd_pins ov5640_lei_0/CMOS_DB]
+endgroup
+set_property name cmos_data [get_bd_ports CMOS_DB_0]
+connect_bd_net [get_bd_ports CMOS_SCLK] [get_bd_pins ov5640_lei_0/CMOS_SCLK]
+startgroup
+connect_bd_net [get_bd_ports CMOS_SDAT] [get_bd_pins ov5640_lei_0/CMOS_SDAT]
+endgroup
+connect_bd_net [get_bd_ports CMOS_XCLK] [get_bd_pins ov5640_lei_0/CMOS_XCLK]
+connect_bd_net [get_bd_ports cmos_rst_n] [get_bd_pins ov5640_lei_0/cmos_rst_n]
+startgroup
+connect_bd_net [get_bd_ports cmos_pwdn] [get_bd_pins ov5640_lei_0/cmos_pwdn]
+endgroup
+connect_bd_net [get_bd_pins ov5640_lei_0/pclk] [get_bd_pins v_vid_in_axi4s_0/vid_io_in_clk]
+connect_bd_net [get_bd_pins ov5640_lei_0/cmos_data_vld] [get_bd_pins v_vid_in_axi4s_0/vid_active_video]
+connect_bd_net [get_bd_pins ov5640_lei_0/cmos_clk_en] [get_bd_pins v_vid_in_axi4s_0/vid_io_in_ce]
+connect_bd_net [get_bd_pins ov5640_lei_0/capture_data] [get_bd_pins v_vid_in_axi4s_0/vid_data]
+startgroup
+connect_bd_net [get_bd_pins ov5640_lei_0/vsync] [get_bd_pins v_vid_in_axi4s_0/vid_vsync]
+endgroup
+report_ip_status -name ip_status 
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei_v1_0_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp/ov5640_lei_v1_0_project e:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/component.xml
+update_compile_order -fileset sources_1
+close_project
+make_wrapper -files [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -top
+report_ip_status -name ip_status 
+report_ip_status -name ip_status 
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+catch { config_ip_cache -export [get_ips -all design_1_v_vid_in_axi4s_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_v_vid_in_axi4s_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_processing_system7_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_processing_system7_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_axi_vdma_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_axi_vdma_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_v_axi4s_vid_out_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_v_axi4s_vid_out_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_v_tc_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_v_tc_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_clk_wiz_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_clk_wiz_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_hdmi_trans_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_hdmi_trans_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_rst_ps7_0_50M_0] }
+catch { [ delete_ip_run [get_ips -all design_1_rst_ps7_0_50M_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_ila_0_0] }
+catch { [ delete_ip_run [get_ips -all design_1_ila_0_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_xbar_0] }
+catch { [ delete_ip_run [get_ips -all design_1_xbar_0] ] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_1] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_0] }
+catch { config_ip_cache -export [get_ips -all design_1_ov5640_lei_0_1] }
+export_ip_user_files -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+launch_runs -jobs 8 design_1_ov5640_lei_0_1_synth_1
+export_simulation -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/sim_scripts -ip_user_files_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files -ipstatic_source_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Xilinx/Xlib} {questa=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/questa} {riviera=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/riviera} {activehdl=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top design_1_wrapper [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+launch_runs impl_1 -jobs 8
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+launch_sdk -workspace E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk -hwspec E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+file copy -force E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/impl_1/design_1_wrapper.sysdef E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+
+launch_sdk -workspace E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk -hwspec E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+open_hw
+connect_hw_server
+open_hw_target
+set_property PROGRAM.FILE {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/impl_1/design_1_wrapper.bit} [get_hw_devices xc7z010_1]
+set_property PROBES.FILE {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/impl_1/design_1_wrapper.ltx} [get_hw_devices xc7z010_1]
+set_property FULL_PROBES.FILE {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/impl_1/design_1_wrapper.ltx} [get_hw_devices xc7z010_1]
+current_hw_device [get_hw_devices xc7z010_1]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila -timeout 0 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+set_property TRIGGER_COMPARE_VALUE eq1'bX [get_hw_probes design_1_i/axi_vdma_0_M_AXI_S2MM_AWVALID -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+add_wave -into {hw_ila_data_1.wcfg} -radix hex { {design_1_i/axi_vdma_0_M_AXI_S2MM_AWADDR} }
+add_wave -into {hw_ila_data_1.wcfg} -radix hex { {design_1_i/axi_vdma_0_M_AXI_S2MM_AWADDR} {design_1_i/axi_vdma_0_M_AXI_S2MM_AWBURST} {design_1_i/axi_vdma_0_M_AXI_S2MM_AWCACHE} {design_1_i/axi_vdma_0_M_AXI_S2MM_AWLEN} {design_1_i/axi_vdma_0_M_AXI_S2MM_AWPROT} {design_1_i/axi_vdma_0_M_AXI_S2MM_AWREADY} {design_1_i/axi_vdma_0_M_AXI_S2MM_AWSIZE} {design_1_i/axi_vdma_0_M_AXI_S2MM_AWVALID} {design_1_i/axi_vdma_0_M_AXI_S2MM_BREADY} {design_1_i/axi_vdma_0_M_AXI_S2MM_BRESP} {design_1_i/axi_vdma_0_M_AXI_S2MM_BVALID} {design_1_i/axi_vdma_0_M_AXI_S2MM_WDATA} {design_1_i/axi_vdma_0_M_AXI_S2MM_WLAST} {design_1_i/axi_vdma_0_M_AXI_S2MM_WREADY} {design_1_i/axi_vdma_0_M_AXI_S2MM_WSTRB} {design_1_i/axi_vdma_0_M_AXI_S2MM_WVALID} }
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+save_wave_config {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wcfg}
+set_property TRIGGER_COMPARE_VALUE eq1'b1 [get_hw_probes design_1_i/axi_vdma_0_M_AXI_S2MM_WVALID -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila -timeout 0 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+set_property TRIGGER_COMPARE_VALUE eq1'bB [get_hw_probes design_1_i/axi_vdma_0_M_AXI_S2MM_WVALID -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+set_property location {2590 90} [get_bd_intf_ports FIXED_IO]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:ila:6.2 ila_1
+endgroup
+set_property location {3 1110 1304} [get_bd_cells ila_1]
+set_property location {2 705 1044} [get_bd_cells ov5640_lei_0]
+set_property location {3 1074 1228} [get_bd_cells ila_1]
+set_property -dict [list CONFIG.C_PROBE14_WIDTH {24} CONFIG.C_PROBE6_WIDTH {8} CONFIG.C_NUM_OF_PROBES {16} CONFIG.C_ENABLE_ILA_AXI_MON {false} CONFIG.C_MONITOR_TYPE {Native}] [get_bd_cells ila_1]
+connect_bd_net [get_bd_pins ila_1/clk] [get_bd_pins processing_system7_0/FCLK_CLK0]
+connect_bd_net [get_bd_pins ila_1/probe0] [get_bd_pins clk_wiz_1/clk_out1]
+connect_bd_net [get_bd_pins ila_1/probe1] [get_bd_pins clk_wiz_1/locked]
+connect_bd_net [get_bd_ports cmos_vsync] [get_bd_pins ila_1/probe2]
+connect_bd_net [get_bd_ports cmos_href] [get_bd_pins ila_1/probe3]
+connect_bd_net [get_bd_ports cmos_pclk] [get_bd_pins ila_1/probe4]
+startgroup
+set_property -dict [list CONFIG.C_PROBE6_WIDTH {1} CONFIG.C_PROBE5_WIDTH {8}] [get_bd_cells ila_1]
+endgroup
+connect_bd_net [get_bd_ports cmos_data] [get_bd_pins ila_1/probe5]
+connect_bd_net [get_bd_pins ila_1/probe6] [get_bd_pins ov5640_lei_0/CMOS_SCLK]
+connect_bd_net [get_bd_pins ila_1/probe7] [get_bd_pins ov5640_lei_0/CMOS_XCLK]
+connect_bd_net [get_bd_pins ila_1/probe8] [get_bd_pins ov5640_lei_0/cmos_rst_n]
+connect_bd_net [get_bd_pins ila_1/probe9] [get_bd_pins ov5640_lei_0/cmos_pwdn]
+connect_bd_net [get_bd_pins ila_1/probe10] [get_bd_pins ov5640_lei_0/pclk]
+connect_bd_net [get_bd_pins ila_1/probe11] [get_bd_pins ov5640_lei_0/cmos_data_vld]
+connect_bd_net [get_bd_pins ila_1/probe12] [get_bd_pins ov5640_lei_0/cmos_clk_en]
+startgroup
+set_property -dict [list CONFIG.C_PROBE14_WIDTH {1} CONFIG.C_PROBE13_WIDTH {24} CONFIG.C_NUM_OF_PROBES {15}] [get_bd_cells ila_1]
+endgroup
+connect_bd_net [get_bd_pins ila_1/probe13] [get_bd_pins ov5640_lei_0/capture_data]
+connect_bd_net [get_bd_pins ila_1/probe14] [get_bd_pins ov5640_lei_0/vsync]
+save_bd_design
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+report_ip_status -name ip_status 
+make_wrapper -files [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -top
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+export_ip_user_files -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+export_simulation -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/sim_scripts -ip_user_files_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files -ipstatic_source_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Xilinx/Xlib} {questa=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/questa} {riviera=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/riviera} {activehdl=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+file copy -force E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/impl_1/design_1_wrapper.sysdef E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+
+launch_sdk -workspace E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk -hwspec E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_2 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property TRIGGER_COMPARE_VALUE eq1'bR [get_hw_probes design_1_i/cmos_vsync_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila -timeout 0 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila -timeout 0 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila -timeout 0 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+set_property TRIGGER_COMPARE_VALUE eq1'bX [get_hw_probes design_1_i/cmos_vsync_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_2 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_2 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+set_property TRIGGER_COMPARE_VALUE eq1'bX [get_hw_probes design_1_i/axi_vdma_0_M_AXI_S2MM_WVALID -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+wait_on_hw_ila -timeout 0 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+startgroup
+make_bd_intf_pins_external  [get_bd_intf_pins processing_system7_0/GPIO_0]
+endgroup
+set_property name emio_sccb [get_bd_intf_ports GPIO_0_0]
+delete_bd_objs [get_bd_nets Net]
+delete_bd_objs [get_bd_nets ov5640_lei_0_CMOS_SCLK]
+delete_bd_objs [get_bd_ports CMOS_SDAT]
+delete_bd_objs [get_bd_ports CMOS_SCLK]
+connect_bd_net [get_bd_ports cmos_data] [get_bd_pins ila_1/probe6]
+undo
+connect_bd_net [get_bd_pins ila_1/probe6] [get_bd_pins ov5640_lei_0/cmos_pwdn]
+undo
+connect_bd_net [get_bd_ports KEY] [get_bd_pins ila_1/probe6]
+make_wrapper -files [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -top
+report_ip_status -name ip_status 
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_1] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_0] }
+export_ip_user_files -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+export_simulation -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/sim_scripts -ip_user_files_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files -ipstatic_source_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Xilinx/Xlib} {questa=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/questa} {riviera=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/riviera} {activehdl=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+file copy -force E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/impl_1/design_1_wrapper.sysdef E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+
+launch_sdk -workspace E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk -hwspec E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_2 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+set_property TRIGGER_COMPARE_VALUE eq1'bR [get_hw_probes design_1_i/cmos_href_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property CONTROL.TRIGGER_POSITION 200 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property TRIGGER_COMPARE_VALUE eq1'bX [get_hw_probes design_1_i/cmos_href_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property TRIGGER_COMPARE_VALUE eq1'bR [get_hw_probes design_1_i/cmos_vsync_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property TRIGGER_COMPARE_VALUE eq1'bX [get_hw_probes design_1_i/cmos_vsync_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property TRIGGER_COMPARE_VALUE eq24'bXXXX_XXXX_XXXX_XXXX_XXXX_XXXX [get_hw_probes design_1_i/ov5640_lei_0_capture_data -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property TRIGGER_COMPARE_VALUE neq24'bXXXX_XXXX_XXXX_XXXX_XXXX_XXXX [get_hw_probes design_1_i/ov5640_lei_0_capture_data -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+set_property TRIGGER_COMPARE_VALUE neq24'b0000_0000_0000_0000_0000_0000 [get_hw_probes design_1_i/ov5640_lei_0_capture_data -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd}
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei_v1_0_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp/ov5640_lei_v1_0_project e:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/component.xml
+update_compile_order -fileset sources_1
+current_project ov5640_hdmi
+current_project ov5640_lei_v1_0_project
+close_project
+update_ip_catalog -rebuild -scan_changes
+report_ip_status -name ip_status
+ipx::edit_ip_in_project -upgrade true -name ov5640_lei_v1_0_project -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.tmp/ov5640_lei_v1_0_project e:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new/component.xml
+update_compile_order -fileset sources_1
+set_property core_revision 3 [ipx::current_core]
+ipx::update_source_project_archive -component [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::move_temp_component_back -component [ipx::current_core]
+close_project -delete
+update_ip_catalog -rebuild -repo_path e:/XiongDa/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/new
+report_ip_status -name ip_status 
+upgrade_ip -vlnv xilinx.com:user:ov5640_lei:1.0 [get_ips  design_1_ov5640_lei_0_1] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips design_1_ov5640_lei_0_1] -no_script -sync -force -quiet
+report_ip_status -name ip_status 
+make_wrapper -files [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -top
+report_ip_status -name ip_status 
+generate_target all [get_files  E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+catch { config_ip_cache -export [get_ips -all design_1_ov5640_lei_0_1] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_1] }
+catch { config_ip_cache -export [get_ips -all design_1_auto_pc_0] }
+export_ip_user_files -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd]
+launch_runs -jobs 8 design_1_ov5640_lei_0_1_synth_1
+export_simulation -of_objects [get_files E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.srcs/sources_1/bd/design_1/design_1.bd] -directory E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/sim_scripts -ip_user_files_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files -ipstatic_source_dir E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Xilinx/Xlib} {questa=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/questa} {riviera=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/riviera} {activehdl=E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+file copy -force E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/impl_1/design_1_wrapper.sysdef E:/XiongDa/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.sdk/design_1_wrapper.hdf
+
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_1"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"design_1_i/ila_0"}]]

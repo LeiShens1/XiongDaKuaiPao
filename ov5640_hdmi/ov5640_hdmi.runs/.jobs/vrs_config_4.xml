@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="design_1_ddr3_hdmi_ov5640_0_0_synth_1" LaunchDir="D:/ZYNQ_Mizar-7010/04_SDK_Demo/20_ov5640_hdmi/ov5640_hdmi/ov5640_hdmi.runs/design_1_ddr3_hdmi_ov5640_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

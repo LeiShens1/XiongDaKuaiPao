@@ -1,0 +1,117 @@
+// (c) Copyright 1995-2026 Xilinx, Inc. All rights reserved.
+// 
+// This file contains confidential and proprietary information
+// of Xilinx, Inc. and is protected under U.S. and
+// international copyright and other intellectual property
+// laws.
+// 
+// DISCLAIMER
+// This disclaimer is not a license and does not grant any
+// rights to the materials distributed herewith. Except as
+// otherwise provided in a valid license issued to you by
+// Xilinx, and to the maximum extent permitted by applicable
+// law: (1) THESE MATERIALS ARE MADE AVAILABLE "AS IS" AND
+// WITH ALL FAULTS, AND XILINX HEREBY DISCLAIMS ALL WARRANTIES
+// AND CONDITIONS, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+// BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, NON-
+// INFRINGEMENT, OR FITNESS FOR ANY PARTICULAR PURPOSE; and
+// (2) Xilinx shall not be liable (whether in contract or tort,
+// including negligence, or under any other theory of
+// liability) for any loss or damage of any kind or nature
+// related to, arising under or in connection with these
+// materials, including for any direct, or any indirect,
+// special, incidental, or consequential loss or damage
+// (including loss of data, profits, goodwill, or any type of
+// loss or damage suffered as a result of any action brought
+// by a third party) even if such damage or loss was
+// reasonably foreseeable or Xilinx had been advised of the
+// possibility of the same.
+// 
+// CRITICAL APPLICATIONS
+// Xilinx products are not designed or intended to be fail-
+// safe, or for use in any application requiring fail-safe
+// performance, such as life-support or safety devices or
+// systems, Class III medical devices, nuclear facilities,
+// applications related to the deployment of airbags, or any
+// other applications that could lead to death, personal
+// injury, or severe property or environmental damage
+// (individually and collectively, "Critical
+// Applications"). Customer assumes the sole risk and
+// liability of any use of Xilinx products in Critical
+// Applications, subject only to applicable laws and
+// regulations governing limitations on product liability.
+// 
+// THIS COPYRIGHT NOTICE AND DISCLAIMER MUST BE RETAINED AS
+// PART OF THIS FILE AT ALL TIMES.
+// 
+// DO NOT MODIFY THIS FILE.
+
+
+// IP VLNV: xilinx.com:user:ov5640_lei:1.0
+// IP Revision: 3
+
+(* X_CORE_INFO = "ov5640_lei,Vivado 2018.3" *)
+(* CHECK_LICENSE_TYPE = "design_1_ov5640_lei_0_1,ov5640_lei,{}" *)
+(* CORE_GENERATION_INFO = "design_1_ov5640_lei_0_1,ov5640_lei,{x_ipProduct=Vivado 2018.3,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=ov5640_lei,x_ipVersion=1.0,x_ipCoreRevision=3,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
+(* IP_DEFINITION_SOURCE = "package_project" *)
+(* DowngradeIPIdentifiedWarnings = "yes" *)
+module design_1_ov5640_lei_0_1 (
+  clk_camera,
+  clk_locked,
+  CMOS_SCLK,
+  CMOS_SDAT,
+  CMOS_VSYNC,
+  CMOS_HREF,
+  CMOS_PCLK,
+  CMOS_XCLK,
+  CMOS_DB,
+  cmos_rst_n,
+  cmos_pwdn,
+  pclk,
+  cmos_data_vld,
+  cmos_clk_en,
+  capture_data,
+  vsync,
+  KEY1
+);
+
+input wire clk_camera;
+input wire clk_locked;
+output wire CMOS_SCLK;
+inout wire CMOS_SDAT;
+input wire CMOS_VSYNC;
+input wire CMOS_HREF;
+input wire CMOS_PCLK;
+output wire CMOS_XCLK;
+input wire [7 : 0] CMOS_DB;
+(* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME cmos_rst_n, POLARITY ACTIVE_LOW, INSERT_VIP 0" *)
+(* X_INTERFACE_INFO = "xilinx.com:signal:reset:1.0 cmos_rst_n RST" *)
+output wire cmos_rst_n;
+output wire cmos_pwdn;
+output wire pclk;
+output wire cmos_data_vld;
+output wire cmos_clk_en;
+output wire [23 : 0] capture_data;
+output wire vsync;
+input wire KEY1;
+
+  ov5640_lei inst (
+    .clk_camera(clk_camera),
+    .clk_locked(clk_locked),
+    .CMOS_SCLK(CMOS_SCLK),
+    .CMOS_SDAT(CMOS_SDAT),
+    .CMOS_VSYNC(CMOS_VSYNC),
+    .CMOS_HREF(CMOS_HREF),
+    .CMOS_PCLK(CMOS_PCLK),
+    .CMOS_XCLK(CMOS_XCLK),
+    .CMOS_DB(CMOS_DB),
+    .cmos_rst_n(cmos_rst_n),
+    .cmos_pwdn(cmos_pwdn),
+    .pclk(pclk),
+    .cmos_data_vld(cmos_data_vld),
+    .cmos_clk_en(cmos_clk_en),
+    .capture_data(capture_data),
+    .vsync(vsync),
+    .KEY1(KEY1)
+  );
+endmodule
